@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Anshul Saini - Full Stack Developer & ML Enthusiast Portfolio"/>
+  <meta name="keywords" content="Anshul Saini, Portfolio, Full Stack, ML, Python, Developer"/>
+  <meta property="og:title" content="Anshul Saini | Portfolio"/>
+  <meta property="og:description" content="Full Stack Developer & ML Enthusiast"/>
+  <title>Anshul Saini | Portfolio</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet"/>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- AOS Animation -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"/>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ===== LOADER ===== -->
+  <div id="loader">
+    <div class="loader-content">
+      <div class="loader-logo">AS</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <div class="loader-text">Initializing...</div>
+    </div>
+  </div>
+
+  <!-- ===== CURSOR ===== -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-logo">AS<span class="neon">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home">
+    <canvas id="matrix-canvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-greeting">Hello, World! 👋</div>
+      <h1 class="hero-name">Anshul <span class="neon">Saini</span></h1>
+      <div class="hero-title">
+        <span class="typewriter" id="typewriter"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-bio">B.Tech CSE  • </p>
+<div class="hero-tags">
+  <span class="hero-tag"><i class="fas fa-brain"></i> AI/ML</span>
+  <span class="hero-tag"><i class="fas fa-chart-bar"></i> Data Analytics</span>
+  <span class="hero-tag"><i class="fas fa-code"></i> DSA</span>
+  <span class="hero-tag"><i class="fab fa-python"></i> Python</span>
+  <span class="hero-tag"><i class="fas fa-database"></i> SQL</span>
+</div>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-secondary">Hire Me</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/anshulsaini007" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/anshul-saini-4078b4320" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:chintu21saini@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">About <span class="neon">Me</span></h2>
+      <div class="about-grid">
+        <div class="about-image" data-aos="fade-right">
+          <div class="image-frame">
+            <div class="image-placeholder">
+              <span>AS</span>
+            </div>
+            <div class="image-border"></div>
+          </div>
+        </div>
+        <div class="about-text" data-aos="fade-left">
+          <h3>Who Am I?</h3>
+          <p id="about-bio">Loading...</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number" data-count="5">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="3">0</span>
+              <span class="stat-label">Internships</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="4">0</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="9">0</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+          </div>
+          <div class="about-info">
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt neon"></i>
+              <span>Roorkee, Uttarakhand</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-graduation-cap neon"></i>
+              <span>B.Tech CSE — COER University</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-envelope neon"></i>
+              <span>chintu21saini@gmail.com</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-phone neon"></i>
+              <span>+91-7500721729</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">My <span class="neon">Skills</span></h2>
+      <div id="skills-container" class="skills-grid"></div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">My <span class="neon">Projects</span></h2>
+      <div class="project-filters" data-aos="fade-up">
+        <button class="filter-btn active" data-filter="All">All</button>
+        <button class="filter-btn" data-filter="ML/AI">ML/AI</button>
+        <button class="filter-btn" data-filter="Web">Web</button>
+        <button class="filter-btn" data-filter="Data">Data</button>
+      </div>
+      <div id="projects-container" class="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">My <span class="neon">Experience</span></h2>
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Aug 2025 – Sep 2025</span>
+            <h3>House Price Prediction Model</h3>
+            <p>Python, Scikit-learn — Regression-based ML predictions</p>
+            <span class="timeline-tag">ML Project</span>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Jul 2025 – Aug 2025</span>
+            <h3>DSA Intern — InternPE</h3>
+            <p>C++, GitHub, VS Code — Practical problem solving using DSA</p>
+            <span class="timeline-tag">Internship</span>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">May 2025 – Jul 2025</span>
+            <h3>SQL & Aptitude Intern — COER University</h3>
+            <p>SQL, MS Excel — Database queries and aptitude tasks</p>
+            <span class="timeline-tag">Internship</span>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Mar 2025 – Apr 2025</span>
+            <h3>Real-Time Weather Dashboard</h3>
+            <p>Power BI, API — Live API-based visual insights</p>
+            <span class="timeline-tag">Data Project</span>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Jan 2025 – Feb 2025</span>
+            <h3>HR Analytics Dashboard</h3>
+            <p>Power BI, Excel — Attrition and performance dashboard</p>
+            <span class="timeline-tag">Data Project</span>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Full Stack Internship — Codec Technologies</span>
+            <h3>1-Month Full Stack Development Internship</h3>
+            <p>HTML, CSS, JS, Node.js, MongoDB — Building this portfolio!</p>
+            <span class="timeline-tag">Current</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+  <section id="certifications">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">My <span class="neon">Certifications</span></h2>
+      <div class="cert-grid">
+        <div class="cert-card" data-aos="zoom-in">
+          <i class="fas fa-certificate neon"></i>
+          <h3>Data Analytics Job Simulation</h3>
+          <p>Deloitte Australia — Forage</p>
+          <span class="cert-date">July 2025</span>
+        </div>
+        <div class="cert-card" data-aos="zoom-in" data-aos-delay="100">
+          <i class="fas fa-robot neon"></i>
+          <h3>GenAI-Powered Data Analytics</h3>
+          <p>Tata — Forage</p>
+          <span class="cert-date">July 2025</span>
+        </div>
+        <div class="cert-card" data-aos="zoom-in" data-aos-delay="200">
+          <i class="fas fa-trophy neon"></i>
+          <h3>Internal Hackathon Participant</h3>
+          <p>COER University</p>
+          <span class="cert-date">Nov 2024</span>
+        </div>
+        <div class="cert-card" data-aos="zoom-in" data-aos-delay="300">
+          <i class="fab fa-google neon"></i>
+          <h3>Responsible AI</h3>
+          <p>Google Cloud Skills Boost</p>
+          <span class="cert-date">Nov 2024</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Get In <span class="neon">Touch</span></h2>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <h3>Let's Work Together!</h3>
+          <p>I'm currently looking for internship and entry-level opportunities. Whether you have a question or just want to say hi, my inbox is always open!</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <i class="fas fa-envelope neon"></i>
+              <span>chintu21saini@gmail.com</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone neon"></i>
+              <span>+91-7500721729</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt neon"></i>
+              <span>Roorkee, Uttarakhand, India</span>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/anshulsaini007" target="_blank" class="social-btn"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://linkedin.com/in/anshul-saini-4078b4320" target="_blank" class="social-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+          </div>
+        </div>
+        <div class="contact-form" data-aos="fade-left">
+          <div id="form-success" class="form-success" style="display:none">
+            <i class="fas fa-check-circle"></i>
+            <p>Message sent successfully! I'll get back to you soon.</p>
+          </div>
+          <div id="contact-form">
+            <div class="form-group">
+              <input type="text" id="name" placeholder="Your Name" required/>
+              <label>Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" placeholder="Your Email" required/>
+              <label>Email</label>
+            </div>
+            <div class="form-group">
+              <input type="text" id="subject" placeholder="Subject" required/>
+              <label>Subject</label>
+            </div>
+            <div class="form-group">
+              <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+              <label>Message</label>
+            </div>
+            <button type="button" class="btn-primary" id="send-btn" onclick="sendMessage()">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">AS<span class="neon">.</span></div>
+      <p>Designed & Built by <span class="neon">Anshul Saini</span></p>
+      <p class="footer-sub">© 2025 All Rights Reserved</p>
+      <div class="footer-socials">
+        <a href="https://github.com/anshulsaini007" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/anshul-saini-4078b4320" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:chintu21saini@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
