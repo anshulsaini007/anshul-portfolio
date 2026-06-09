@@ -1,5 +1,5 @@
 // ===== API BASE URL =====
-const API = 'http://localhost:5000/api';
+const API = ' https://anshul-portfolio-4s0z.onrender.com';
 // ===== CANVAS OPACITY FIX =====
 document.getElementById('matrix-canvas').style.opacity = '1';
 
