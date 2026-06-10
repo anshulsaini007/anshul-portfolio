@@ -1,5 +1,5 @@
 // ===== API BASE URL =====
-const API = ' https://anshul-portfolio-4s0z.onrender.com';
+const API = 'https://tumhara-render-url.onrender.com/api';
 // ===== CANVAS OPACITY FIX =====
 document.getElementById('matrix-canvas').style.opacity = '1';
 
