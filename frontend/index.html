@@ -3,40 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="description" content="Anshul Saini - Full Stack Developer & ML Enthusiast Portfolio"/>
-  <meta name="keywords" content="Anshul Saini, Portfolio, Full Stack, ML, Python, Developer"/>
+  <meta name="description" content="Anshul Saini - Data Analyst & AI/ML Engineer Portfolio"/>
+  <meta name="keywords" content="Anshul Saini, Portfolio, Data Analyst, ML, Python, Developer"/>
   <meta property="og:title" content="Anshul Saini | Portfolio"/>
-  <meta property="og:description" content="Full Stack Developer & ML Enthusiast"/>
+  <meta property="og:description" content="Data Analyst & AI/ML Enthusiast"/>
   <title>Anshul Saini | Portfolio</title>
-
-  <!-- Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet"/>
-
-  <!-- Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-
-  <!-- AOS Animation -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"/>
-
-  <!-- Custom CSS -->
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
 
-  <!-- ===== LOADER ===== -->
   <div id="loader">
     <div class="loader-content">
       <div class="loader-logo">AS</div>
       <div class="loader-bar"><div class="loader-fill"></div></div>
-      <div class="loader-text">Initializing...</div>
+      <div class="loader-text">&gt; Initializing Portfolio...</div>
     </div>
   </div>
 
-  <!-- ===== CURSOR ===== -->
   <div class="cursor"></div>
   <div class="cursor-follower"></div>
 
-  <!-- ===== NAVBAR ===== -->
   <nav id="navbar">
     <div class="nav-logo">AS<span class="neon">.</span></div>
     <ul class="nav-links">
@@ -45,29 +34,64 @@
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#certifications">Certs</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <div class="hamburger"><span></span><span></span><span></span></div>
   </nav>
 
-  <!-- ===== HERO ===== -->
+  <!-- HERO -->
   <section id="home">
     <canvas id="matrix-canvas"></canvas>
+    <div class="corner corner-tl"></div>
+    <div class="corner corner-tr"></div>
+    <div class="corner corner-bl"></div>
+    <div class="corner corner-br"></div>
+    <i class="fab fa-python tech-float" style="top:15%;left:8%;animation-delay:0s;font-size:2rem;color:#00fff2"></i>
+    <i class="fas fa-brain tech-float" style="top:20%;right:10%;animation-delay:1s;font-size:1.8rem;color:#ff00ff"></i>
+    <i class="fas fa-database tech-float" style="top:65%;left:6%;animation-delay:2s;font-size:1.5rem;color:#00fff2"></i>
+    <i class="fas fa-code tech-float" style="top:70%;right:8%;animation-delay:3s;font-size:1.8rem;color:#ff00ff"></i>
+    <i class="fas fa-microchip tech-float" style="top:40%;left:4%;animation-delay:1.5s;font-size:1.6rem;color:#ffff00"></i>
+    <i class="fas fa-robot tech-float" style="top:35%;right:5%;animation-delay:2.5s;font-size:1.8rem;color:#00fff2"></i>
+    <i class="fas fa-chart-line tech-float" style="top:80%;left:15%;animation-delay:0.5s;font-size:1.4rem;color:#ff00ff"></i>
+    <i class="fas fa-network-wired tech-float" style="top:25%;left:20%;animation-delay:3.5s;font-size:1.3rem;color:#ffff00"></i>
+    <i class="fab fa-github tech-float" style="top:75%;right:18%;animation-delay:4s;font-size:1.6rem;color:#00fff2"></i>
+    <i class="fas fa-terminal tech-float" style="top:50%;left:3%;animation-delay:2s;font-size:1.4rem;color:#ff00ff"></i>
+    <i class="fas fa-atom tech-float" style="top:55%;right:4%;animation-delay:1s;font-size:1.5rem;color:#ffff00"></i>
+    <i class="fas fa-laptop-code tech-float" style="top:88%;left:40%;animation-delay:3s;font-size:1.5rem;color:#00fff2"></i>
     <div class="hero-content">
-      <div class="hero-greeting">Hello, World! 👋</div>
+      <div class="hero-greeting">&gt; Hello, World! 👋 _</div>
       <h1 class="hero-name">Anshul <span class="neon">Saini</span></h1>
       <div class="hero-title">
-        <span class="typewriter" id="typewriter"></span>
+        <span id="typewriter"></span>
         <span class="cursor-blink">|</span>
       </div>
-      <p class="hero-bio">B.Tech CSE  • </p>
-<div class="hero-tags">
-  <span class="hero-tag"><i class="fas fa-brain"></i> AI/ML</span>
-  <span class="hero-tag"><i class="fas fa-chart-bar"></i> Data Analytics</span>
-  <span class="hero-tag"><i class="fas fa-code"></i> DSA</span>
-  <span class="hero-tag"><i class="fab fa-python"></i> Python</span>
-  <span class="hero-tag"><i class="fas fa-database"></i> SQL</span>
-</div>
+      <div class="hero-tags">
+        <span class="hero-tag"><i class="fas fa-brain"></i> AI/ML</span>
+        <span class="hero-tag"><i class="fas fa-chart-bar"></i> Data Analytics</span>
+        <span class="hero-tag"><i class="fas fa-code"></i> DSA</span>
+        <span class="hero-tag"><i class="fab fa-python"></i> Python</span>
+        <span class="hero-tag"><i class="fas fa-database"></i> SQL</span>
+        <span class="hero-tag"><i class="fas fa-graduation-cap"></i> B.Tech CSE</span>
+      </div>
+      <div class="hero-stats-bar">
+        <div class="hero-stat-item">
+          <span class="hero-stat-num">9.27</span>
+          <span class="hero-stat-label">CGPA</span>
+        </div>
+        <div class="hero-stat-item">
+          <span class="hero-stat-num">5+</span>
+          <span class="hero-stat-label">Projects</span>
+        </div>
+        <div class="hero-stat-item">
+          <span class="hero-stat-num">3+</span>
+          <span class="hero-stat-label">Internships</span>
+        </div>
+        <div class="hero-stat-item">
+          <span class="hero-stat-num">4+</span>
+          <span class="hero-stat-label">Certifications</span>
+        </div>
+      </div>
       <div class="hero-buttons">
         <a href="#projects" class="btn-primary">View Projects</a>
         <a href="#contact" class="btn-secondary">Hire Me</a>
@@ -84,86 +108,250 @@
     </div>
   </section>
 
-  <!-- ===== ABOUT ===== -->
+  <!-- ABOUT -->
   <section id="about">
     <div class="container">
       <h2 class="section-title" data-aos="fade-up">About <span class="neon">Me</span></h2>
       <div class="about-grid">
         <div class="about-image" data-aos="fade-right">
           <div class="image-frame">
-            <div class="image-placeholder">
-              <span>AS</span>
-            </div>
+            <div class="image-placeholder"><span>AS</span></div>
             <div class="image-border"></div>
           </div>
         </div>
         <div class="about-text" data-aos="fade-left">
           <h3>Who Am I?</h3>
-          <p id="about-bio">Loading...</p>
+          <p>Detail-oriented Computer Science student with strong foundations in Python, C++, SQL, and Data Structures. Skilled in AI/ML concepts and data-driven problem solving. Passionate about building intelligent solutions using machine learning, data analysis, and automation.</p>
           <div class="about-stats">
-            <div class="stat">
-              <span class="stat-number" data-count="5">0</span>
-              <span class="stat-label">Projects</span>
-            </div>
-            <div class="stat">
-              <span class="stat-number" data-count="3">0</span>
-              <span class="stat-label">Internships</span>
-            </div>
-            <div class="stat">
-              <span class="stat-number" data-count="4">0</span>
-              <span class="stat-label">Certifications</span>
-            </div>
-            <div class="stat">
-              <span class="stat-number" data-count="9">0</span>
-              <span class="stat-label">CGPA</span>
-            </div>
+            <div class="stat"><span class="stat-number" data-count="5">0</span><span class="stat-label">Projects</span></div>
+            <div class="stat"><span class="stat-number" data-count="3">0</span><span class="stat-label">Internships</span></div>
+            <div class="stat"><span class="stat-number" data-count="4">0</span><span class="stat-label">Certs</span></div>
+            <div class="stat"><span class="stat-number" data-count="9">0</span><span class="stat-label">CGPA</span></div>
           </div>
           <div class="about-info">
-            <div class="info-item">
-              <i class="fas fa-map-marker-alt neon"></i>
-              <span>Roorkee, Uttarakhand</span>
-            </div>
-            <div class="info-item">
-              <i class="fas fa-graduation-cap neon"></i>
-              <span>B.Tech CSE — COER University</span>
-            </div>
-            <div class="info-item">
-              <i class="fas fa-envelope neon"></i>
-              <span>chintu21saini@gmail.com</span>
-            </div>
-            <div class="info-item">
-              <i class="fas fa-phone neon"></i>
-              <span>+91-7500721729</span>
-            </div>
+            <div class="info-item"><i class="fas fa-map-marker-alt neon"></i><span>Roorkee, Uttarakhand</span></div>
+            <div class="info-item"><i class="fas fa-graduation-cap neon"></i><span>B.Tech CSE — COER University (2028)</span></div>
+            <div class="info-item"><i class="fas fa-envelope neon"></i><span>chintu21saini@gmail.com</span></div>
+            <div class="info-item"><i class="fas fa-phone neon"></i><span>+91-7500721729</span></div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== SKILLS ===== -->
+  <!-- SKILLS -->
   <section id="skills">
     <div class="container">
       <h2 class="section-title" data-aos="fade-up">My <span class="neon">Skills</span></h2>
-      <div id="skills-container" class="skills-grid"></div>
+      <div class="skills-grid">
+
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="0">
+          <h3><i class="fas fa-code"></i> Languages</h3>
+          <div class="skill-item">
+            <div class="skill-info"><span>Python</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>C++</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>SQL</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>JavaScript</span><span>70%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>HTML & CSS</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+          <h3><i class="fas fa-brain"></i> AI / ML</h3>
+          <div class="skill-item">
+            <div class="skill-info"><span>Machine Learning</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Scikit-learn</span><span>78%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:78%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Regression & Classification</span><span>82%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Neural Networks</span><span>65%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Deep Learning (Basics)</span><span>65%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+          <h3><i class="fas fa-chart-bar"></i> Data Analytics</h3>
+          <div class="skill-item">
+            <div class="skill-info"><span>Pandas</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>NumPy</span><span>82%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Matplotlib & Seaborn</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>EDA & Feature Engineering</span><span>78%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:78%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Data Cleaning</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+          <h3><i class="fas fa-tools"></i> Tools & Platforms</h3>
+          <div class="skill-item">
+            <div class="skill-info"><span>Power BI</span><span>82%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Jupyter Notebook</span><span>88%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Google Colab</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>MS Excel (Advanced)</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Git & GitHub</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>VS Code</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="400">
+          <h3><i class="fas fa-server"></i> Web Development</h3>
+          <div class="skill-item">
+            <div class="skill-info"><span>Node.js & Express</span><span>70%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>MongoDB</span><span>70%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>REST APIs</span><span>72%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:72%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>DSA (C++)</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+          </div>
+        </div>
+
+      </div>
     </div>
   </section>
 
-  <!-- ===== PROJECTS ===== -->
+  <!-- PROJECTS -->
   <section id="projects">
     <div class="container">
       <h2 class="section-title" data-aos="fade-up">My <span class="neon">Projects</span></h2>
       <div class="project-filters" data-aos="fade-up">
-        <button class="filter-btn active" data-filter="All">All</button>
-        <button class="filter-btn" data-filter="ML/AI">ML/AI</button>
-        <button class="filter-btn" data-filter="Web">Web</button>
-        <button class="filter-btn" data-filter="Data">Data</button>
+        <button class="filter-btn active" onclick="filterProjects('All')">All</button>
+        <button class="filter-btn" onclick="filterProjects('ML/AI')">ML/AI</button>
+        <button class="filter-btn" onclick="filterProjects('Web')">Web</button>
+        <button class="filter-btn" onclick="filterProjects('Data')">Data</button>
       </div>
-      <div id="projects-container" class="projects-grid"></div>
+      <div class="projects-grid" id="projects-container">
+
+        <div class="project-card" data-category="ML/AI" data-aos="fade-up" data-aos-delay="0">
+          <span class="project-tag">ML/AI</span>
+          <h3>🍄 Mushroom Toxicity Classifier</h3>
+          <p>AI/ML model classifying mushrooms as toxic or non-toxic using multiple classification algorithms. Achieved high accuracy with feature engineering and EDA techniques.</p>
+          <div class="project-techs">
+            <span class="tech-tag">Python</span><span class="tech-tag">Scikit-learn</span>
+            <span class="tech-tag">Pandas</span><span class="tech-tag">NumPy</span><span class="tech-tag">Matplotlib</span>
+          </div>
+          <div class="project-links">
+            <span style="color:var(--text-dim);font-size:0.85rem"><i class="fab fa-github"></i> Private</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="ML/AI" data-aos="fade-up" data-aos-delay="100">
+          <span class="project-tag">ML/AI</span>
+          <h3>🏠 House Price Prediction Model</h3>
+          <p>Regression-based ML model predicting house prices using feature engineering, data cleaning, and EDA. Trained on real-world dataset with optimized accuracy score.</p>
+          <div class="project-techs">
+            <span class="tech-tag">Python</span><span class="tech-tag">Scikit-learn</span>
+            <span class="tech-tag">Pandas</span><span class="tech-tag">Regression</span><span class="tech-tag">Seaborn</span>
+          </div>
+          <div class="project-links">
+            <span style="color:var(--text-dim);font-size:0.85rem"><i class="fab fa-github"></i> Private</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="Data" data-aos="fade-up" data-aos-delay="200">
+          <span class="project-tag">Data</span>
+          <h3>📊 HR Analytics Dashboard</h3>
+          <p>Interactive Power BI dashboard analyzing employee attrition, performance metrics, and HR KPIs. Enables data-driven HR decisions with dynamic visual insights.</p>
+          <div class="project-techs">
+            <span class="tech-tag">Power BI</span><span class="tech-tag">MS Excel</span>
+            <span class="tech-tag">DAX</span><span class="tech-tag">Data Analysis</span>
+          </div>
+          <div class="project-links">
+            <span style="color:var(--text-dim);font-size:0.85rem"><i class="fab fa-github"></i> Private</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="Data" data-aos="fade-up" data-aos-delay="300">
+          <span class="project-tag">Data</span>
+          <h3>🌦️ Real-Time Weather Dashboard</h3>
+          <p>Live API-based weather visualization dashboard built with Power BI. Fetches real-time weather data and displays dynamic insights with auto-refresh capability.</p>
+          <div class="project-techs">
+            <span class="tech-tag">Power BI</span><span class="tech-tag">REST API</span>
+            <span class="tech-tag">JSON</span><span class="tech-tag">Data Visualization</span>
+          </div>
+          <div class="project-links">
+            <span style="color:var(--text-dim);font-size:0.85rem"><i class="fab fa-github"></i> Private</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="Web" data-aos="fade-up" data-aos-delay="400">
+          <span class="project-tag">Web</span>
+          <h3>🚀 Personal Portfolio Website</h3>
+          <p>Full-stack portfolio with Node.js backend, MongoDB database, REST APIs, email integration, and stunning cyberpunk UI with universe animations. Production-ready on Netlify + Render.</p>
+          <div class="project-techs">
+            <span class="tech-tag">HTML/CSS/JS</span><span class="tech-tag">Node.js</span>
+            <span class="tech-tag">MongoDB</span><span class="tech-tag">Express.js</span><span class="tech-tag">Netlify</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/anshulsaini007/anshul-portfolio" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://merry-sunburst-afebbb.netlify.app" target="_blank"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+
+      </div>
     </div>
   </section>
 
-  <!-- ===== EXPERIENCE ===== -->
+  <!-- EXPERIENCE -->
   <section id="experience">
     <div class="container">
       <h2 class="section-title" data-aos="fade-up">My <span class="neon">Experience</span></h2>
@@ -171,62 +359,35 @@
         <div class="timeline-item" data-aos="fade-right">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <span class="timeline-date">Aug 2025 – Sep 2025</span>
-            <h3>House Price Prediction Model</h3>
-            <p>Python, Scikit-learn — Regression-based ML predictions</p>
-            <span class="timeline-tag">ML Project</span>
-          </div>
-        </div>
-        <div class="timeline-item" data-aos="fade-left">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">Jul 2025 – Aug 2025</span>
-            <h3>DSA Intern — InternPE</h3>
-            <p>C++, GitHub, VS Code — Practical problem solving using DSA</p>
-            <span class="timeline-tag">Internship</span>
-          </div>
-        </div>
-        <div class="timeline-item" data-aos="fade-right">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">May 2025 – Jul 2025</span>
-            <h3>SQL & Aptitude Intern — COER University</h3>
-            <p>SQL, MS Excel — Database queries and aptitude tasks</p>
-            <span class="timeline-tag">Internship</span>
-          </div>
-        </div>
-        <div class="timeline-item" data-aos="fade-left">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">Mar 2025 – Apr 2025</span>
-            <h3>Real-Time Weather Dashboard</h3>
-            <p>Power BI, API — Live API-based visual insights</p>
-            <span class="timeline-tag">Data Project</span>
-          </div>
-        </div>
-        <div class="timeline-item" data-aos="fade-right">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">Jan 2025 – Feb 2025</span>
-            <h3>HR Analytics Dashboard</h3>
-            <p>Power BI, Excel — Attrition and performance dashboard</p>
-            <span class="timeline-tag">Data Project</span>
-          </div>
-        </div>
-        <div class="timeline-item" data-aos="fade-left">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">Full Stack Internship — Codec Technologies</span>
-            <h3>1-Month Full Stack Development Internship</h3>
-            <p>HTML, CSS, JS, Node.js, MongoDB — Building this portfolio!</p>
+            <span class="timeline-date">Jun 2026 — Present</span>
+            <h3>Full Stack Development Intern</h3>
+            <p>Codec Technologies — Node.js, MongoDB, REST APIs, Production Deployment</p>
             <span class="timeline-tag">Current</span>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Jul 2025 — Aug 2025</span>
+            <h3>DSA Intern — InternPE</h3>
+            <p>C++, GitHub, VS Code — Practical problem solving using Data Structures & Algorithms</p>
+            <span class="timeline-tag">Internship</span>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">May 2025 — Jul 2025</span>
+            <h3>SQL & Aptitude Intern — COER University</h3>
+            <p>SQL, MS Excel — Database queries, normalization and analytical problem solving</p>
+            <span class="timeline-tag">Internship</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== CERTIFICATIONS ===== -->
+  <!-- CERTIFICATIONS -->
   <section id="certifications">
     <div class="container">
       <h2 class="section-title" data-aos="fade-up">My <span class="neon">Certifications</span></h2>
@@ -251,7 +412,7 @@
         </div>
         <div class="cert-card" data-aos="zoom-in" data-aos-delay="300">
           <i class="fab fa-google neon"></i>
-          <h3>Responsible AI</h3>
+          <h3>Introduction to Responsible AI</h3>
           <p>Google Cloud Skills Boost</p>
           <span class="cert-date">Nov 2024</span>
         </div>
@@ -259,27 +420,18 @@
     </div>
   </section>
 
-  <!-- ===== CONTACT ===== -->
+  <!-- CONTACT -->
   <section id="contact">
     <div class="container">
       <h2 class="section-title" data-aos="fade-up">Get In <span class="neon">Touch</span></h2>
       <div class="contact-grid">
         <div class="contact-info" data-aos="fade-right">
           <h3>Let's Work Together!</h3>
-          <p>I'm currently looking for internship and entry-level opportunities. Whether you have a question or just want to say hi, my inbox is always open!</p>
+          <p>I'm currently looking for internship and entry-level opportunities in Data Analytics, AI/ML, and Full Stack Development. My inbox is always open!</p>
           <div class="contact-details">
-            <div class="contact-item">
-              <i class="fas fa-envelope neon"></i>
-              <span>chintu21saini@gmail.com</span>
-            </div>
-            <div class="contact-item">
-              <i class="fas fa-phone neon"></i>
-              <span>+91-7500721729</span>
-            </div>
-            <div class="contact-item">
-              <i class="fas fa-map-marker-alt neon"></i>
-              <span>Roorkee, Uttarakhand, India</span>
-            </div>
+            <div class="contact-item"><i class="fas fa-envelope neon"></i><span>chintu21saini@gmail.com</span></div>
+            <div class="contact-item"><i class="fas fa-phone neon"></i><span>+91-7500721729</span></div>
+            <div class="contact-item"><i class="fas fa-map-marker-alt neon"></i><span>Roorkee, Uttarakhand, India</span></div>
           </div>
           <div class="contact-socials">
             <a href="https://github.com/anshulsaini007" target="_blank" class="social-btn"><i class="fab fa-github"></i> GitHub</a>
@@ -289,24 +441,20 @@
         <div class="contact-form" data-aos="fade-left">
           <div id="form-success" class="form-success" style="display:none">
             <i class="fas fa-check-circle"></i>
-            <p>Message sent successfully! I'll get back to you soon.</p>
+            <p>Message sent! I'll get back to you soon. 🚀</p>
           </div>
           <div id="contact-form">
             <div class="form-group">
               <input type="text" id="name" placeholder="Your Name" required/>
-              <label>Name</label>
             </div>
             <div class="form-group">
               <input type="email" id="email" placeholder="Your Email" required/>
-              <label>Email</label>
             </div>
             <div class="form-group">
               <input type="text" id="subject" placeholder="Subject" required/>
-              <label>Subject</label>
             </div>
             <div class="form-group">
               <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
-              <label>Message</label>
             </div>
             <button type="button" class="btn-primary" id="send-btn" onclick="sendMessage()">
               <span>Send Message</span>
@@ -318,12 +466,12 @@
     </div>
   </section>
 
-  <!-- ===== FOOTER ===== -->
+  <!-- FOOTER -->
   <footer>
     <div class="footer-content">
       <div class="footer-logo">AS<span class="neon">.</span></div>
       <p>Designed & Built by <span class="neon">Anshul Saini</span></p>
-      <p class="footer-sub">© 2025 All Rights Reserved</p>
+      <p class="footer-sub">© 2026 All Rights Reserved</p>
       <div class="footer-socials">
         <a href="https://github.com/anshulsaini007" target="_blank"><i class="fab fa-github"></i></a>
         <a href="https://linkedin.com/in/anshul-saini-4078b4320" target="_blank"><i class="fab fa-linkedin"></i></a>
@@ -332,7 +480,6 @@
     </div>
   </footer>
 
-  <!-- ===== SCRIPTS ===== -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
   <script src="script.js"></script>
 </body>
